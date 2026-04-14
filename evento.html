@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Evento de Clique</title>
+</head>
+<body>
+
+    <!-- Campo de entrada -->
+    <input type="text" id="meuInput" placeholder="Digite algo">
+
+    <!-- Botão -->
+    <button id="meuBotao">Clique aqui</button>
+
+    <script>
+        // Pegar o botão
+        const botao = document.getElementById("meuBotao");
+
+        // Adicionar evento de clique
+        botao.addEventListener("click", function() {
+            
+            // Pegar valor do input
+            const valor = document.getElementById("meuInput").value;
+
+            // Mostrar no console
+            console.log("Valor digitado:", valor);
+        });
+    </script>
+
+</body>
+</html>
